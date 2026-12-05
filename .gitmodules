@@ -25,3 +25,6 @@
 [submodule "5-aplikasi-mobile/latihan-firebase"]
 	path = 5-aplikasi-mobile/latihan-firebase
 	url = https://github.com/AkhmadKhilman/latihan-firebase.git
+[submodule "5-aplikasi-mobile/latihan-API"]
+	path = 5-aplikasi-mobile/latihan-API
+	url = https://github.com/AkhmadKhilman/latihan-API.git
