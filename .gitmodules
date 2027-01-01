@@ -28,3 +28,6 @@
 [submodule "5-aplikasi-mobile/latihan-API"]
 	path = 5-aplikasi-mobile/latihan-API
 	url = https://github.com/AkhmadKhilman/latihan-API.git
+[submodule "5-aplikasi-mobile/apk-workflow"]
+	path = 5-aplikasi-mobile/apk-workflow
+	url = https://github.com/AkhmadKhilman/apk-workflow.git
